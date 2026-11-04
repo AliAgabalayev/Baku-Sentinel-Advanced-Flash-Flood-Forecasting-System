@@ -1,10 +1,8 @@
-# 🌊 Baku Sentinel — Flash Flood Forecasting System
+# Baku Sentinel
 
-> ## **Team GALE**  
+Team GALE estimates flash-flood risk across Baku using weather and terrain data. The system reports risk by zone over a 30-day forecast horizon.
 
-**Advanced flash flood risk prediction across Baku's terrain micro-zones using meteorological and hydrological data over a 30-day horizon.**
-
----
+Across five chronological validation folds, the model achieved a mean PR-AUC of **0.26 ± 0.16**. On the held-out test period, it reached **0.795 recall** at **0.330 precision**. [Evaluation and threshold selection](#model-performance)
 
 ## Table of Contents
 
